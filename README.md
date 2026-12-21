@@ -1,4 +1,4 @@
-# Projeto Agenda de Consultas Médicas - CP2 Mobile
+# Agenda médica · Consultas em React Native e Expo
 
 **Aluno:** Pedro Moura Barros  
 **RM:** 550260
